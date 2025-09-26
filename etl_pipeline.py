@@ -143,7 +143,7 @@ def deploy_to_database(fact_table, dim_tables):
     database = 'TestDB'
     username = 'SA'
     password = os.getenv('DB_PASSWORD', 'Passw0rd123456')
-    
+    ###
     try:
         # Create database engine
         connection_string = f'mssql+pymssql://{username}:{password}@{server}/{database}'
